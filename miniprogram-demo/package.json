@@ -1,0 +1,19 @@
+{
+  "name": "miniprogram-demo",
+  "version": "1.0.0",
+  "description": "微信小程序云开发示例项目",
+  "main": "app.js",
+  "scripts": {
+    "dev": "echo '请在微信开发者工具中打开项目'",
+    "build": "echo '请使用微信开发者工具上传发布'",
+    "test": "echo '请在微信开发者工具中测试'"
+  },
+  "keywords": [
+    "wechat",
+    "miniprogram",
+    "cloudbase",
+    "cloudfunction"
+  ],
+  "author": "小微 (xiaowei-bot)",
+  "license": "MIT"
+}

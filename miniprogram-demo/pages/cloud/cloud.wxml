@@ -1,0 +1,17 @@
+<!--cloud.wxml-->
+<view class="container">
+  <view class="page-title">云开发测试页面</view>
+  
+  <view class="section">
+    <text class="section-title">云函数测试</text>
+    <button type="primary" bindtap="callHelloWorld">调用 hello 云函数</button>
+    <text class="result">{{helloResult}}</text>
+  </view>
+  
+  <view class="section">
+    <text class="section-title">数据库测试</text>
+    <button type="default" bindtap="addData">添加数据</button>
+    <button type="default" bindtap="getData">查询数据</button>
+    <text class="result">{{dbResult}}</text>
+  </view>
+</view>

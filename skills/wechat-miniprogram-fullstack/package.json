@@ -1,0 +1,59 @@
+{
+  "name": "wechat-miniprogram-fullstack",
+  "version": "1.0.0",
+  "description": "微信小程序全栈开发技能 - 从前端到后端、从设计到部署的完整解决方案",
+  "main": "SKILL.md",
+  "scripts": {
+    "init": "bash scripts/init-project.sh",
+    "build": "node scripts/build-wechat.js",
+    "build:uni": "node scripts/build-uni.js",
+    "deploy": "node scripts/ci-deploy.js"
+  },
+  "keywords": [
+    "wechat",
+    "miniprogram",
+    "fullstack",
+    "weixin",
+    "小程序",
+    "全栈",
+    "cloudbase",
+    "uni-app"
+  ],
+  "author": "小微 (xiaowei-bot)",
+  "license": "MIT-0",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "miniprogram-ci": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/skills"
+  },
+  "bugs": {
+    "url": "https://github.com/openclaw/skills/issues"
+  },
+  "homepage": "https://clawhub.com",
+  "clawhub": {
+    "name": "WeChat MiniProgram Fullstack",
+    "description": "微信小程序全栈开发 - 整合 11 个优秀技能精华，覆盖前端、后端、UI/UX、数据库、认证、测试、性能、CI/CD 全方位能力",
+    "tags": [
+      "latest",
+      "wechat",
+      "miniprogram",
+      "fullstack",
+      "cloudbase",
+      "uni-app",
+      "backend",
+      "api-design",
+      "testing",
+      "performance"
+    ],
+    "category": "development",
+    "version": "1.0.0"
+  }
+}
